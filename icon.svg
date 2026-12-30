@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="localSpeechChip" x1="8" y1="9" x2="27" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4EBCD7"/><stop offset="1" stop-color="#407BD0"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#localSpeechChip)" stroke-width="2.15" stroke-linecap="round">
+    <rect x="9.25" y="9.25" width="17.5" height="17.5" rx="4.25"/>
+    <path d="M14.5 7v2m7-2v2m-7 18v2m7-2v2M7 14.5h2m-2 7h2m18-7h2m-2 7h2"/>
+    <path d="M14 16.5v3m4-6v9m4-7.25v5.5"/>
+  </g>
+</svg>

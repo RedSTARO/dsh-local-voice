@@ -1,0 +1,17 @@
+# Apply after the official Voice input bundle. Keep both normal and automatic
+# selection local even without the optional client-side presentation helpers.
+- insert:
+    - id: local-voice
+      name: '@local/dsh-local-voice'
+- id: speech-to-text
+  name: '@deepseek-ai/dsh-experimental-speech-to-text'
+  config:
+    defaultProvider: local-voice-input-compat-sensevoice-vulkan
+    autoOrder: [local-voice-input-compat-sensevoice-vulkan]
+    language: auto
+- id: speech-to-text-sensevoice
+  name: '@deepseek-ai/dsh-experimental-speech-to-text-sensevoice'
+  disabled: true
+- id: speech-to-text-deepseek
+  name: '@deepseek-ai/dsh-speech-to-text-deepseek'
+  disabled: true

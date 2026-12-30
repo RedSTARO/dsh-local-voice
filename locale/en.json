@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Local speech recognition (SenseVoice Vulkan)",
+    "description": "Enable Voice input first, then this bundle. Use the microphone beside the draft. Recordings go to the authorized offline GPU worker on the DSH host. Requires a non-root Linux user. Recognition stops without CPU or cloud fallback if the worker is unavailable. Disabling this bundle may restore cloud recognition."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@local/dsh-local-voice",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Use a pre-authorized, offline SenseVoice Vulkan recognizer on the DSH host with the built-in Voice input controls.",
+  "repository": { "type": "git", "url": "https://github.com/RedSTARO/dsh-local-voice.git" },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md", "src", "test"],
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}
